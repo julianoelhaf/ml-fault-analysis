@@ -1,0 +1,10 @@
+task,family,ms,fold,state
+FD,svm,30,0,wait_for_reference
+FD,svm,30,1,wait_for_reference
+FD,stacking,30,1,wait_for_reference
+FD,svm,30,3,wait_for_reference
+FD,svm,30,4,wait_for_reference
+FD,stacking,40,0,wait_for_reference
+FD,stacking,40,1,wait_for_reference
+FD,stacking,40,2,wait_for_reference
+FD,stacking,40,4,wait_for_reference

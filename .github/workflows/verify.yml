@@ -1,0 +1,32 @@
+name: Verify package and protocols
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd  # v5.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405  # v6.2.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Build and install
+        run: |
+          python -m pip install build pytest PyYAML
+          python -m build
+          python -m pip install --no-deps -r requirements-github.txt
+          python -m pip install dist/*.whl
+          python -m pip check
+          python tools/verify_release.py > release-check.json
+          python tools/verify_snapshot.py
+      - name: Check packaged folds, CLI and input handling without fitting
+        run: |
+          python -m ml_fault_analysis
+          python -m ml_fault_analysis.results --help
+          python -m ml_fault_analysis.figures --help
+          python -m pytest -q tests/test_audit.py tests/test_figures.py tests/test_paper_protocols.py tests/test_results.py tests/test_splits.py tests/test_windows.py tests/test_reference_protocol.py tests/test_training_cli.py tests/test_release.py

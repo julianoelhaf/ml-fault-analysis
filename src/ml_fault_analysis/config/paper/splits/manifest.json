@@ -1,0 +1,242 @@
+{
+  "assignments": {
+    "FC": {
+      "10": {
+        "cnn": "episodes_07830fc0374a",
+        "cnn_lstm": "episodes_07830fc0374a",
+        "dilated_cnn": "episodes_07830fc0374a",
+        "gru": "episodes_07830fc0374a",
+        "inceptiontime": "episodes_07830fc0374a",
+        "lstm": "episodes_07830fc0374a",
+        "rnn": "episodes_07830fc0374a",
+        "tcn": "episodes_07830fc0374a",
+        "tft": "episodes_07830fc0374a"
+      },
+      "20": {
+        "cnn": "episodes_e2ac5c8b195f",
+        "cnn_lstm": "episodes_e2ac5c8b195f",
+        "dilated_cnn": "episodes_e2ac5c8b195f",
+        "gru": "episodes_e2ac5c8b195f",
+        "inceptiontime": "episodes_e2ac5c8b195f",
+        "lstm": "episodes_e2ac5c8b195f",
+        "rnn": "episodes_e2ac5c8b195f",
+        "tcn": "episodes_e2ac5c8b195f",
+        "tft": "episodes_e2ac5c8b195f"
+      },
+      "30": {
+        "cnn": "episodes_0dd35100e82f",
+        "cnn_lstm": "episodes_0dd35100e82f",
+        "dilated_cnn": "episodes_0dd35100e82f",
+        "gru": "episodes_0dd35100e82f",
+        "inceptiontime": "episodes_0dd35100e82f",
+        "lstm": "episodes_0dd35100e82f",
+        "rnn": "episodes_0dd35100e82f",
+        "tcn": "episodes_0dd35100e82f",
+        "tft": "episodes_0dd35100e82f"
+      },
+      "40": {
+        "cnn": "episodes_07830fc0374a",
+        "cnn_lstm": "episodes_07830fc0374a",
+        "dilated_cnn": "episodes_07830fc0374a",
+        "gru": "episodes_07830fc0374a",
+        "inceptiontime": "episodes_07830fc0374a",
+        "lstm": "episodes_07830fc0374a",
+        "rnn": "episodes_07830fc0374a",
+        "tcn": "episodes_07830fc0374a",
+        "tft": "episodes_07830fc0374a"
+      },
+      "50": {
+        "cnn": "episodes_07830fc0374a",
+        "cnn_lstm": "episodes_07830fc0374a",
+        "dilated_cnn": "episodes_07830fc0374a",
+        "gru": "episodes_07830fc0374a",
+        "inceptiontime": "episodes_07830fc0374a",
+        "lstm": "episodes_07830fc0374a",
+        "rnn": "episodes_07830fc0374a",
+        "tcn": "episodes_07830fc0374a",
+        "tft": "episodes_07830fc0374a"
+      }
+    },
+    "FD": {
+      "10": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      },
+      "20": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      },
+      "30": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      },
+      "40": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      },
+      "50": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      }
+    },
+    "FL": {
+      "10": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      },
+      "20": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      },
+      "30": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      },
+      "40": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      },
+      "50": {
+        "cnn": "episodes_db11baedc0f5",
+        "cnn_lstm": "episodes_db11baedc0f5",
+        "dilated_cnn": "episodes_db11baedc0f5",
+        "gru": "episodes_db11baedc0f5",
+        "inceptiontime": "episodes_db11baedc0f5",
+        "lstm": "episodes_db11baedc0f5",
+        "rnn": "episodes_db11baedc0f5",
+        "tcn": "episodes_db11baedc0f5",
+        "tft": "episodes_db11baedc0f5"
+      }
+    },
+    "FLI": {
+      "10": {
+        "cnn": "episodes_3ec281ed919c",
+        "cnn_lstm": "episodes_3ec281ed919c",
+        "dilated_cnn": "episodes_3ec281ed919c",
+        "gru": "episodes_3ec281ed919c",
+        "inceptiontime": "episodes_3ec281ed919c",
+        "lstm": "episodes_3ec281ed919c",
+        "rnn": "episodes_3ec281ed919c",
+        "tcn": "episodes_3ec281ed919c",
+        "tft": "episodes_3ec281ed919c"
+      },
+      "20": {
+        "cnn": "episodes_3ec281ed919c",
+        "cnn_lstm": "episodes_3ec281ed919c",
+        "dilated_cnn": "episodes_3ec281ed919c",
+        "gru": "episodes_3ec281ed919c",
+        "inceptiontime": "episodes_3ec281ed919c",
+        "lstm": "episodes_3ec281ed919c",
+        "rnn": "episodes_3ec281ed919c",
+        "tcn": "episodes_3ec281ed919c",
+        "tft": "episodes_3ec281ed919c"
+      },
+      "30": {
+        "cnn": "episodes_3ec281ed919c",
+        "cnn_lstm": "episodes_3ec281ed919c",
+        "dilated_cnn": "episodes_3ec281ed919c",
+        "gru": "episodes_3ec281ed919c",
+        "inceptiontime": "episodes_3ec281ed919c",
+        "lstm": "episodes_3ec281ed919c",
+        "rnn": "episodes_3ec281ed919c",
+        "tcn": "episodes_3ec281ed919c",
+        "tft": "episodes_3ec281ed919c"
+      },
+      "40": {
+        "cnn": "episodes_3ec281ed919c",
+        "cnn_lstm": "episodes_3ec281ed919c",
+        "dilated_cnn": "episodes_3ec281ed919c",
+        "gru": "episodes_3ec281ed919c",
+        "inceptiontime": "episodes_3ec281ed919c",
+        "lstm": "episodes_3ec281ed919c",
+        "rnn": "episodes_3ec281ed919c",
+        "tcn": "episodes_3ec281ed919c",
+        "tft": "episodes_3ec281ed919c"
+      },
+      "50": {
+        "cnn": "episodes_b23e5dc2066e",
+        "cnn_lstm": "episodes_b23e5dc2066e",
+        "dilated_cnn": "episodes_b23e5dc2066e",
+        "gru": "episodes_b23e5dc2066e",
+        "inceptiontime": "episodes_b23e5dc2066e",
+        "lstm": "episodes_3ec281ed919c",
+        "rnn": "episodes_3ec281ed919c",
+        "tcn": "episodes_3ec281ed919c",
+        "tft": "episodes_3ec281ed919c"
+      }
+    }
+  },
+  "episodes_sha256": "a403631032988ce20f799bcdb37cc4a792d8aa894fd3eb3a5c9a544fe368bdb3",
+  "sha256": {
+    "episodes_07830fc0374a": "14abf7d38c0e0c25deb7b2623b9d537c2530daf6ae339baa246a2a0edbdf80bd",
+    "episodes_0dd35100e82f": "9d75d67d06139d7b0e0b6377e435defa74a3d9c257c26d0dc6f5100944a830e6",
+    "episodes_3ec281ed919c": "8dbec1a785f5509a3f2f352552cd3faf68d5be34bdc58e974b9ff9be4fc1083e",
+    "episodes_b23e5dc2066e": "6a859b7e9904415ade067b193b69c7e37f1234fa635a013175b709303e491445",
+    "episodes_db11baedc0f5": "368b83f51069fb6367fe073728f25810c016db103cc66e8b94339ac3b749c46d",
+    "episodes_e2ac5c8b195f": "e752dc03bc184688d56a6971aa415537e6528fee61c7681e54d11b2a1376ca7b"
+  },
+  "version": 1
+}

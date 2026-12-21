@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this software, the PROTECT-90 release, and the methods used in your experiment."
+type: software
+license: MIT
+title: "ML Fault Analysis"
+version: "0.1.0"
+authors:
+  - family-names: Oelhaf
+    given-names: Julian
+abstract: "Classical machine learning for fault detection, classification, line identification and localization on PROTECT-90."
+keywords:
+  - power system protection
+  - fault analysis
+  - PROTECT-90

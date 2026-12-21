@@ -1,0 +1,13 @@
+include CITATION.cff LICENSE DATA-NOTICE.md
+recursive-include docs *.md
+recursive-include examples *.py *.json
+recursive-include slurm *.sbatch
+recursive-include tests *.py
+include tools/verify_release.py
+
+include tools/verify_snapshot.py results/SNAPSHOT.md results/snapshot.sha256
+recursive-include results/historical *.csv
+recursive-include results/reproduction *.csv
+recursive-include results/supplementary *.csv
+
+include requirements-github.txt
