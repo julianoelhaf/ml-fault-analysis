@@ -52,8 +52,8 @@ decision tree and extra trees.
 ## Prepare PROTECT-90 inputs
 
 The builder checks the GridWaveforms version and source digest before
-processing inputs. Existing receipts from revision `c20d6a3` retain their
-producer metadata. The reader verifies all partition files and the ordered
+processing inputs. Existing receipts from GridWaveforms 0.3.0rc8 and revision
+`c20d6a3` retain their producer metadata. The reader verifies all partition files and the ordered
 window index before reuse. Place the two original [PROTECT-90 v1.0.0](https://doi.org/10.5281/zenodo.21109169)
 files in one directory:
 
