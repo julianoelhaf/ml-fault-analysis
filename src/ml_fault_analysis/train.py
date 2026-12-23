@@ -36,6 +36,10 @@ def summarize(root):
             for name in ("stacking.npz", "environment.json"):
                 if sha256((path / name).read_bytes()).hexdigest() != hashes.get(name):
                     raise ValueError(f"Checksum mismatch: {path / name}")
+        # Worker counts may differ between folds, for example after a resubmission.
+        config.pop("jobs", None)
+        config["parameters"] = {k: v for k, v in config.get("parameters", {}).items()
+                                if k.split("__")[-1] != "n_jobs"}
         if config.pop("fold") != fold or (reference is not None and config != reference):
             raise ValueError("Inconsistent fold configuration")
         reference = config
