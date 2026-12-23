@@ -23,13 +23,13 @@ def test_metadata_and_catalog():
     assert sum(len(REPORTED[t]) for t in TASKS) == 42
 
 
-@pytest.mark.parametrize("legacy", [False, True])
-def test_receipt_identity(tmp_path, legacy):
+@pytest.mark.parametrize("producer", [ex.REVISION, *ex.PREVIOUS])
+def test_receipt_identity(tmp_path, producer):
     receipt = tmp_path / "receipt.json"
     current = dict(revision=ex.REVISION, source=ex.SOURCE, files={"x": "expected"})
     saved = current.copy()
-    if legacy:
-        saved.update(revision=ex.LEGACY_REVISION, source=ex.LEGACY_SOURCE)
+    if producer in ex.PREVIOUS:
+        saved.update(revision=producer, source=ex.PREVIOUS[producer])
     receipt.write_text(json.dumps({"partition": saved}))
     before = receipt.read_bytes()
     with patch.object(w, "_receipt", return_value=receipt), patch.object(

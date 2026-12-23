@@ -18,7 +18,7 @@ import pandas as pd
 import pyarrow
 
 from .extraction import (ARCHIVE, CHANNELS, EPISODES, LABELS, RAW, REVISION, SOURCE,
-                         LEGACY_REVISION, LEGACY_SOURCE,
+                         PREVIOUS,
                          check_version, config, digest, extract, raw_path, shape)
 
 INDEX = {
@@ -129,8 +129,9 @@ def verify(work_dir, width):
     dataset, current = _inspect(raw, width, config(work_dir, width))
     # Preserve the producer identity. The current reader has already checked
     # every sidecar, waveform hash and ordered window index in _inspect.
-    if saved["partition"].get("revision") == LEGACY_REVISION:
-        current.update(revision=LEGACY_REVISION, source=LEGACY_SOURCE)
+    producer = saved["partition"].get("revision")
+    if producer in PREVIOUS:
+        current.update(revision=producer, source=PREVIOUS[producer])
     if saved["partition"] != current:
         raise ValueError(f"{width} ms: build receipt mismatch")
     return dataset

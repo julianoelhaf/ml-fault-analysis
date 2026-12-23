@@ -193,7 +193,7 @@ Omit `--dl-model` even for FLI at 50 ms. The default `archived` protocol keeps
 the six historical profiles. The selected profile is recorded in each fold.
 FD target semantics and scaling remain explicit choices.
 
-GridWaveforms 0.3.0rc8 includes the frozen assignment and verifies its
+GridWaveforms 0.3.0rc9 includes the frozen assignment and verifies its
 checksum locally. No separate checkout or path override is required.
 The option selects a shared partition only. Keep the original target,
 preprocessing, training population and split settings for historical results.
