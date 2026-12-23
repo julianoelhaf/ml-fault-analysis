@@ -72,7 +72,8 @@ def test_fold_sd(tmp_path, protocol, ddof):
     for fold, score in enumerate(scores):
         path = tmp_path / f"fold-{fold}"
         path.mkdir()
-        write(path / "config.json", dict(fold=fold, protocol=protocol))
+        write(path / "config.json", dict(
+            fold=fold, protocol=protocol, jobs=fold + 1, parameters={"rf__n_jobs": fold + 1}))
         write(path / "metrics.json", dict(fold=fold, macro_f1=float(score)))
         write(path / "timing.json", {})
         (path / "predictions.parquet").touch()
@@ -81,26 +82,9 @@ def test_fold_sd(tmp_path, protocol, ddof):
     summarize(tmp_path)
     stats = json.loads((tmp_path / "summary.json").read_bytes())["macro_f1"]
     assert stats["std"] == pytest.approx(scores.std(ddof=ddof))
-
-
-def test_summary_accepts_other_worker_counts_only(tmp_path):
-    from hashlib import sha256
-    from ml_fault_analysis.train import summarize, write
-
-    def save(fold, jobs, depth):
-        path = tmp_path / f"fold-{fold}"
-        path.mkdir(exist_ok=True)
-        write(path / "config.json", dict(fold=fold, jobs=jobs, parameters={
-            "n_jobs": jobs, "rf__n_jobs": jobs, "max_depth": depth}))
-        write(path / "metrics.json", dict(fold=fold, macro_f1=1.0))
-        write(path / "timing.json", {})
-        (path / "predictions.parquet").touch()
-        write(path / "complete.json", {p.name: sha256(p.read_bytes()).hexdigest()
-                                       for p in path.iterdir() if p.name != "complete.json"})
-
-    for fold in range(5):
-        save(fold, 8 if fold == 3 else 4, 10)
-    summarize(tmp_path)
-    save(3, 4, 5)
+    write(path / "config.json", dict(fold=4, protocol=protocol, parameters={"max_depth": 5}))
+    hashes = json.loads((path / "complete.json").read_bytes())
+    hashes["config.json"] = sha256((path / "config.json").read_bytes()).hexdigest()
+    write(path / "complete.json", hashes)
     with pytest.raises(ValueError, match="Inconsistent fold configuration"):
         summarize(tmp_path)
