@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ml-fault-analysis"
-version = "0.1.1"
+version = "0.1.2"
 description = "Reproduce classical fault analysis methods on PROTECT-90"
 readme = "README.md"
 license = "MIT"
