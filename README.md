@@ -8,12 +8,13 @@
   <a href="https://doi.org/10.5281/zenodo.21109169"><img src="https://img.shields.io/badge/Dataset-PROTECT--90-00645C" alt="PROTECT-90 dataset"></a>
 </p>
 
-How well do classical models detect, classify, and locate faults on power lines? This benchmark compares up to 14 models per task on [PROTECT-90 v1.0.0](https://doi.org/10.5281/zenodo.21109169), following the protocols of our ICASSP and ISGT papers.
+How well do classical models detect, classify, and locate faults on power lines? This benchmark compares 14 models per task on [PROTECT-90 v1.0.0](https://doi.org/10.5281/zenodo.21109169), following the protocols of our ICASSP and ISGT papers.
 
 | Benchmark | Scope |
 | --- | --- |
 | **Tasks in [ICASSP 2025](https://doi.org/10.1109/ICASSP49660.2025.10890544)** | Fault detection and faulted-line identification with 14 models |
 | **Tasks in [ISGT Europe 2026](https://arxiv.org/abs/2510.00831)** | Fault classification and fault localization with 7 models each |
+| **Extension** | The other 7 models for classification and for localization, following the ISGT protocol |
 | **Window lengths** | 10, 20, 30, 40, and 50 ms |
 | **Linear models** | Linear or logistic regression, ridge, stochastic gradient descent |
 | **Neighbors and kernels** | k-nearest neighbors, support vector machine |
