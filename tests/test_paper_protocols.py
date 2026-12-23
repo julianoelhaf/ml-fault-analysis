@@ -72,7 +72,8 @@ def test_fold_sd(tmp_path, protocol, ddof):
     for fold, score in enumerate(scores):
         path = tmp_path / f"fold-{fold}"
         path.mkdir()
-        write(path / "config.json", dict(fold=fold, protocol=protocol))
+        write(path / "config.json", dict(
+            fold=fold, protocol=protocol, jobs=fold + 1, parameters={"rf__n_jobs": fold + 1}))
         write(path / "metrics.json", dict(fold=fold, macro_f1=float(score)))
         write(path / "timing.json", {})
         (path / "predictions.parquet").touch()
@@ -81,3 +82,9 @@ def test_fold_sd(tmp_path, protocol, ddof):
     summarize(tmp_path)
     stats = json.loads((tmp_path / "summary.json").read_bytes())["macro_f1"]
     assert stats["std"] == pytest.approx(scores.std(ddof=ddof))
+    write(path / "config.json", dict(fold=4, protocol=protocol, parameters={"max_depth": 5}))
+    hashes = json.loads((path / "complete.json").read_bytes())
+    hashes["config.json"] = sha256((path / "config.json").read_bytes()).hexdigest()
+    write(path / "complete.json", hashes)
+    with pytest.raises(ValueError, match="Inconsistent fold configuration"):
+        summarize(tmp_path)

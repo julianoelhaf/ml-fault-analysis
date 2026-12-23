@@ -307,8 +307,9 @@ sbatch slurm/train.sbatch --work WORK --task FLI --model random_forest --window-
 python -m ml_fault_analysis.train summarize --output outputs/array
 ```
 
-Run `python -m unittest discover -s tests -v` for the full local test suite,
-including small synthetic model fits. Keep generated outputs outside release archives.
+Install the test dependencies with `python -m pip install -e ".[test]"`. Then run
+`python -m pytest tests` for the full local test suite, including small synthetic
+model fits. Keep generated outputs outside release archives.
 
 ### Inspecting the ISGT regression stack
 
