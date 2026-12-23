@@ -74,6 +74,10 @@ for k, r in index(summary, keys).items():
     for name in ("mean", "sd"):
         close(cli[k][name], ref["reference_" + name])
         close(float(r[name]) - float(cli[k][name]), r["delta_" + name])
+extension = read("extension/configurations.csv")
+check(read("extension/folds.csv"), extension, keys)
+require(len(extension) == 70 and not set(index(extension, keys)) & set(index(summary, keys))
+        and {r["task"] for r in extension} == {"FC", "FL"}, "extension grid")
 lookup = index(folds, keys + " fold")
 for name, fields in [("rf", "ms minmax full"), ("n5", "task ms seed minmax"),
                      ("n4", "task family ms")]:
@@ -86,4 +90,4 @@ for name, fields in [("rf", "ms minmax full"), ("n5", "task ms seed minmax"),
         for key, r in index(records, fields + " fold").items():
             close(lookup[key]["score"], r["baseline"])
             close(float(r["score"]) - float(r["baseline"]), r["delta"])
-print("Verified ML reference, reproduction and control tables.")
+print("Verified ML reference, reproduction, extension and control tables.")

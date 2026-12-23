@@ -29,6 +29,25 @@ evidence digest covers the sorted-key Python JSON serialization of the
 corresponding string-valued stacking_evidence.csv row, using default
 separators. Other digests are inherited from the archived result importer.
 
+## Extension to 14 models
+
+`extension/folds.csv` contains 350 further scores for the seven FC and seven
+FL models that the ISGT paper does not report. Together with the reproduction
+tables, all 14 models are available for every task and window length. The
+runs use the ISGT folds, preprocessing, metrics and population SD, with
+scikit-learn 1.7.2 and the package model settings. Stacking uses the ISGT
+inner split. The ISGT paper gives no reference for these models, so
+`extension/configurations.csv` has no deltas.
+
+Every score was recomputed from its stored predictions. Test rows and
+targets match the ISGT reproduction. The digests identify the prediction
+files. The FC support vector machine at 20 to 50 ms was trained as separate
+class pairs and combined with the voting rule of scikit-learn. Three folds
+at 20 ms were also trained in one piece and gave identical predictions.
+
+Stochastic gradient descent diverges for FL, with a mean MAE above 10^9 percent
+of line length. The values are kept as computed.
+
 ## Supplementary preprocessing controls
 
 All control summaries report macro F1 with sample SD over five folds.
