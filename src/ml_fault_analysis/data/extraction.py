@@ -16,10 +16,14 @@ from types import SimpleNamespace
 import numpy as np
 import pandas as pd
 
-REVISION = "0.3.0rc8"
-SOURCE = "1e42e601b20b255767491ac2cca04b845c5ac71428012c47e913bbf5719fab04"
-LEGACY_REVISION = "c20d6a3b56666690f7880e6a5a3c3097bc0349e3"
-LEGACY_SOURCE = "b209e33f0f80e4a73a3c5f920285901dfb298717dc4b65bf72b22e92606b0f06"
+REVISION = "0.3.0rc9"
+SOURCE = "4660c90983f5e1ce591c850d8b45f25f16ba03ff7c840c8e505eafff58d9de0a"
+# Earlier producers of the same waveforms and labels. Their partitions stay valid.
+PREVIOUS = {
+    "0.3.0rc8": "1e42e601b20b255767491ac2cca04b845c5ac71428012c47e913bbf5719fab04",
+    "c20d6a3b56666690f7880e6a5a3c3097bc0349e3":
+        "b209e33f0f80e4a73a3c5f920285901dfb298717dc4b65bf72b22e92606b0f06",
+}
 ARCHIVE = "4ea9c23f7b9ca28a63e1d57b2a00686e811e0e02498dc0dbde4d57c78ab5bad5"
 LABELS = "c1f35ae428894fea893514986d0e55685b66e96bec2d15299f1c7ba3ec93a402"
 RAW = {
